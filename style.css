@@ -23,7 +23,8 @@ body {
 }
 
 button,
-input {
+input,
+select {
   font: inherit;
 }
 
@@ -122,6 +123,84 @@ h1 {
   color: #172033;
 }
 
+.focus-panel {
+  margin: 20px 0;
+  padding: 20px;
+  border: 1px solid #e5e8f0;
+  border-radius: 14px;
+  background: #f8f9fc;
+}
+
+.focus-panel h2 {
+  margin: 0 0 16px;
+  font-size: 1.15rem;
+}
+
+.focus-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #5d6678;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.focus-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #ccd3e1;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #172033;
+}
+
+.focus-select:focus-visible,
+.test-mode input:focus-visible {
+  outline: 3px solid rgba(108, 99, 255, 0.3);
+  outline-offset: 2px;
+}
+
+.test-mode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  margin-top: 14px;
+  color: #414a5e;
+  cursor: pointer;
+}
+
+.test-mode input {
+  width: 17px;
+  height: 17px;
+  accent-color: #6c63ff;
+}
+
+.timer-display {
+  margin: 14px 0 0;
+  color: #172033;
+  font-size: clamp(2.5rem, 10vw, 3.5rem);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.timer-status {
+  min-height: 24px;
+  margin: 4px 0 14px;
+  color: #5d6678;
+  text-align: center;
+}
+
+.timer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
 .todo-list {
   display: grid;
   gap: 10px;
@@ -169,6 +248,13 @@ h1 {
   background: #e1e4ef;
 }
 
+.status-button:disabled,
+.delete-button:disabled,
+.add-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
 .delete-button {
   color: #a82a20;
   background: #fff0ee;
@@ -206,6 +292,10 @@ h1 {
   .todo-app {
     padding: 20px 14px;
     border-radius: 14px;
+  }
+
+  .focus-panel {
+    padding: 16px 12px;
   }
 
   .todo-form {

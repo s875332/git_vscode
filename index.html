@@ -32,6 +32,31 @@
       <span>未完成：<strong id="pending-count">0</strong></span>
     </div>
 
+    <section class="focus-panel" aria-labelledby="focus-heading">
+      <h2 id="focus-heading">專注計時</h2>
+      <label class="focus-label" for="focus-task">專注目標</label>
+      <select id="focus-task" class="focus-select">
+        <option value="">請選擇未完成任務</option>
+      </select>
+
+      <label class="test-mode">
+        <input id="test-mode" type="checkbox">
+        <span>10 秒測試模式</span>
+      </label>
+
+      <p id="timer-display" class="timer-display" role="timer" aria-label="剩餘時間">25:00</p>
+      <p id="timer-status" class="timer-status" role="status" aria-live="polite">
+        選擇未完成任務，準備開始專注。
+      </p>
+
+      <div class="timer-controls">
+        <button id="timer-start" type="button" class="add-button">開始</button>
+        <button id="timer-pause" type="button" class="status-button" disabled>暫停</button>
+        <button id="timer-resume" type="button" class="status-button" disabled>繼續</button>
+        <button id="timer-reset" type="button" class="delete-button" disabled>重設</button>
+      </div>
+    </section>
+
     <ul id="todo-list" class="todo-list" aria-label="待辦事項清單"></ul>
   </main>
 
