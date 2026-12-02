@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>待辦事項管理</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="todo-app">
+    <header class="app-header">
+      <p class="eyebrow">我的工作</p>
+      <h1>待辦事項</h1>
+    </header>
+
+    <form id="todo-form" class="todo-form" autocomplete="off">
+      <label class="sr-only" for="todo-input">新增待辦事項</label>
+      <input
+        id="todo-input"
+        name="todo"
+        type="text"
+        placeholder="輸入新的待辦事項..."
+        maxlength="200"
+      >
+      <button type="submit" class="add-button">新增</button>
+    </form>
+
+    <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+
+    <div class="summary" aria-live="polite">
+      <span>任務總數：<strong id="total-count">0</strong></span>
+      <span>未完成：<strong id="pending-count">0</strong></span>
+    </div>
+
+    <ul id="todo-list" class="todo-list" aria-label="待辦事項清單"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
